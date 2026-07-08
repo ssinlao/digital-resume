@@ -47,6 +47,9 @@ function HeroWindow() {
         background: WIN_GREEN,
         border: `8px solid ${DARK_GREEN}`,
         boxShadow: "-10px 10px 2px rgba(0,0,0,0.37)",
+        position: "relative",
+        top: "100px",
+        left: "50px",
       }}
     >
       {/* Title bar */}
@@ -359,13 +362,24 @@ export default function App() {
                 fontSize: "clamp(18px, 3vw, 36px)",
                 color: GREEN,
                 textShadow: "-2px 2px 0px black",
+                textAlign: "center",
               }}
             >
               DIGITAL RESUME
             </p>
             {/* Solid green line */}
-            <div style={{ height: "6px", background: DARK_GREEN }} />
-          </div>
+            <div
+              style={{
+                height: "10px",
+                background: DARK_GREEN,
+                width: "100%",
+                position: "absolute",
+                left: "0",
+                right: "0",
+                top: "85px",
+              }}
+            />
+            </div>
 
           <div className="px-8 pb-10 flex flex-col gap-10" style={{ paddingTop: "1.5rem" }}>
             {/* Stacked sections + diagram side by side */}
